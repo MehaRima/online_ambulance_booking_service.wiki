@@ -1,0 +1,9 @@
+Welcome to the Ambulance_booking_system_online wiki!
+
+Hello and thanks for stopping by.
+This is an initiative to ask and implement your skills in improving the project.
+The aforementioned theme of work is a group project for and by the students of BCA (MAKAUT),2019.
+It is requested to develop the project code and include your invaluable inputs in PHP & MySql ONLY.
+
+THANK YOU
+
