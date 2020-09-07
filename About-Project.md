@@ -16,6 +16,10 @@ ___________________________________________________________________________
 This ambulance booking website is based on 
 ### Php,MySql for creating the back end *and* Html,Css as the front end part of the service required for university major web project
 
+> **Steps to run this project**
+
+ [Steps to run this project](https://github.com/MehaRima/online_ambulance_booking_service/blob/master/Project_deployment_steps.md)
+
 # Project Update: 21.04.2020 
 
 [Document](https://docs.google.com/document/d/e/2PACX-1vSNHORkCzjNMBzHy1qewcqMhWAtXiYp2ru2l09j-NJL39rAijfrOt_azM-Wkv573dCNUzVCE-WHEWqt/pub)
