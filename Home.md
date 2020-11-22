@@ -13,6 +13,9 @@ Suggestions,Feed backs,or pointing out glitches in the project code will be high
 This project is aimed for the people by the people.
 Come let's  implement our skills together and  improve the project.
 
+== Ask for help,get the help.
+But don't infringe ,that's an earnest request.
+
 
 THANK YOU
 
